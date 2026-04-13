@@ -11,16 +11,16 @@
 		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
 
 		<style>
-			/* Small hero refinement without changing your whole theme */
+			/* Refined hero card without changing your template structure */
 			#header {
-				background: rgba(0, 0, 0, 0.28);
+				background: rgba(0, 0, 0, 0.26);
 				padding: 1.8rem 2rem;
 				border-radius: 18px;
 				max-width: 860px;
 				margin: 0 auto;
 				backdrop-filter: blur(4px);
 				-webkit-backdrop-filter: blur(4px);
-				box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+				box-shadow: 0 12px 35px rgba(0, 0, 0, 0.16);
 			}
 
 			#header h1 {
@@ -37,7 +37,7 @@
 			#header .meta,
 			#header .previous {
 				margin: 0.3em 0;
-				opacity: 0.95;
+				opacity: 0.96;
 			}
 
 			#header .interests {
@@ -50,27 +50,9 @@
 				margin-top: 1.25em;
 			}
 
-			#header nav ul {
-				display: flex;
-				flex-wrap: wrap;
-				justify-content: center;
-				gap: 0.35rem;
-			}
-
-			#header nav ul li {
-				margin: 0;
-			}
-
+			/* Keep the original circular icon look */
 			#header nav ul li a {
-				border: 1px solid rgba(255, 255, 255, 0.2);
-				background: rgba(255, 255, 255, 0.06);
-				transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-			}
-
-			#header nav ul li a:hover {
-				background: rgba(255, 255, 255, 0.12);
-				border-color: rgba(255, 255, 255, 0.35);
-				transform: translateY(-1px);
+				box-shadow: none !important;
 			}
 
 			@media screen and (max-width: 736px) {
@@ -108,7 +90,7 @@
 
 					<p class="interests">
 						Research interests:
-						Human–Computer Interaction &#9672;
+						Human&ndash;Computer Interaction &#9672;
 						Human Factors &#9672;
 						Automated Vehicles &#9672;
 						Adaptive Learning Systems &#9672;
@@ -117,7 +99,11 @@
 
 					<nav>
 						<ul>
-							<!-- <li><a href="CV - Aziz Hasanov (protected).pdf" class="fa fa-file-pdf-o" target="_blank" rel="noopener noreferrer" title="CV - Ask me for the password"><span class="label">CV</span></a></li> -->
+							<li>
+								<a href="Dr.Aziz_Hasanov_CV.pdf" class="icon fa-file-pdf-o" target="_blank" rel="noopener noreferrer" title="CV" aria-label="CV">
+									<span class="label">CV</span>
+								</a>
+							</li>
 							<li>
 								<a href="https://www.linkedin.com/in/aziz-hasanov-88306187/" class="icon fa-linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
 									<span class="label">LinkedIn</span>
@@ -133,7 +119,7 @@
 									<span class="label">Google Scholar</span>
 								</a>
 							</li>
-							<!-- <li><a href="https://orcid.org/0000-0002-8782-3469" target="_blank" rel="noopener noreferrer" title="ORCID"><i class="fa-brands fa-orcid"></i></a></li> -->
+							<!-- <li><a href="https://orcid.org/0000-0002-8782-3469" class="icon fa-id-badge" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID"><span class="label">ORCID</span></a></li> -->
 							<li>
 								<a href="https://github.com/AzizHasanov" class="icon fa-github" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
 									<span class="label">GitHub</span>
