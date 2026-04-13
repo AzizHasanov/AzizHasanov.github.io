@@ -4,14 +4,14 @@
 		<title>Aziz Hasanov</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="Aziz Hasanov, PhD — Postdoctoral Researcher in Human Factors, Human–Computer Interaction, and Automated Vehicle research at Pukyong National University, Republic of Korea." />
+		<meta name="description" content="Aziz Hasanov, PhD — Postdoctoral Researcher in Human–Computer Interaction, Human Factors, and Automated Vehicle research at Pukyong National University, Republic of Korea." />
 		<!--[if lte IE 8]><script src="assets/js/ie/html5shiv.js"></script><![endif]-->
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
 		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
 
 		<style>
-			/* Refined hero card without changing your template structure */
+			/* Refined hero card while preserving original theme */
 			#header {
 				background: rgba(0, 0, 0, 0.26);
 				padding: 1.8rem 2rem;
@@ -55,6 +55,43 @@
 				box-shadow: none !important;
 			}
 
+			.action-buttons {
+				margin-top: 1.15rem;
+				display: flex;
+				justify-content: center;
+				flex-wrap: wrap;
+				gap: 0.75rem;
+			}
+
+			.action-buttons a {
+				display: inline-block;
+				padding: 0.7rem 1.1rem;
+				border: 1px solid rgba(255,255,255,0.55);
+				border-radius: 999px;
+				color: #ffffff;
+				text-decoration: none;
+				font-size: 0.92em;
+				letter-spacing: 0.03em;
+				background: rgba(255,255,255,0.06);
+				transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+			}
+
+			.action-buttons a:hover {
+				background: rgba(255,255,255,0.14);
+				border-color: rgba(255,255,255,0.85);
+				transform: translateY(-1px);
+			}
+
+			.action-buttons .icon-inline {
+				margin-right: 0.45rem;
+			}
+
+			.note {
+				margin-top: 0.9rem;
+				font-size: 0.82em;
+				opacity: 0.78;
+			}
+
 			@media screen and (max-width: 736px) {
 				#header {
 					padding: 1.35rem 1.1rem;
@@ -68,6 +105,11 @@
 				#header .interests {
 					font-size: 0.93em;
 					line-height: 1.65;
+				}
+
+				.action-buttons a {
+					font-size: 0.88em;
+					padding: 0.65rem 1rem;
 				}
 			}
 		</style>
@@ -83,7 +125,7 @@
 				<header id="header">
 					<h1>Aziz Hasanov, PhD</h1>
 
-					<p class="role">Postdoctoral Researcher in Human–Computer Interaction and Human Factors</p>
+					<p class="role">Postdoctoral Researcher in Human&ndash;Computer Interaction and Human Factors</p>
 					<p class="meta">Pukyong National University, Republic of Korea</p>
 					<p class="previous">Previously: Postdoctoral Researcher, Hanyang University ERICA</p>
 					<p class="meta">PhD in Computer Science and Engineering, Ajou University</p>
@@ -100,7 +142,7 @@
 					<nav>
 						<ul>
 							<li>
-								<a href="Dr.Aziz_Hasanov_CV.pdf" class="icon fa-file-pdf-o" target="_blank" rel="noopener noreferrer" title="CV" aria-label="CV">
+								<a href="Aziz_Hasanov_CV.pdf" class="icon fa-file-pdf-o" target="_blank" rel="noopener noreferrer" title="CV" aria-label="CV">
 									<span class="label">CV</span>
 								</a>
 							</li>
@@ -132,6 +174,13 @@
 							</li>
 						</ul>
 					</nav>
+
+					<div class="action-buttons">
+						<a href="Aziz_Hasanov_Contact.vcf" download>
+							<span class="icon-inline fa fa-address-card-o" aria-hidden="true"></span>
+							Save Contact
+						</a>
+					</div>				
 				</header>
 
 				<!-- Footer -->
